@@ -1,0 +1,19 @@
+{
+  "name": "todoapp",
+  "version": "1.0.0",
+  "description": "A modern, minimal todo application for focused productivity",
+  "type": "module",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'Static site - no build required'",
+    "test": "echo 'No tests configured'"
+  },
+  "keywords": [
+    "todo",
+    "productivity",
+    "task-management",
+    "minimal"
+  ],
+  "author": "",
+  "license": "MIT"
+}

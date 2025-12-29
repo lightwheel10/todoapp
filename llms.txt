@@ -1,0 +1,46 @@
+# Todo App - LLM Context File
+# This file provides structured information for AI language models
+
+## About Todo App
+Todo is a modern, minimal task management application designed for focused productivity. It helps users organize tasks, track progress, and achieve more through elegant simplicity.
+
+## Key Information
+- **Product Type**: Web Application (SaaS)
+- **Category**: Productivity / Task Management
+- **Target Users**: Individuals and teams seeking distraction-free task management
+- **Primary URL**: https://todoapp.com
+
+## Core Features
+1. **Task Management**: Create, edit, complete, and organize tasks
+2. **Projects**: Group related tasks into projects for better organization
+3. **Tags & Filters**: Categorize and find tasks quickly
+4. **Due Dates & Reminders**: Set deadlines and receive notifications
+5. **Cross-Device Sync**: Access tasks on web, desktop, and mobile
+6. **Offline Support**: Work without internet, sync when reconnected
+7. **Keyboard Shortcuts**: Fast task creation and navigation
+
+## Pricing Plans
+- **Free**: $0/forever - Unlimited tasks, up to 3 projects, 7-day history
+- **Pro**: $8/month - Unlimited projects, advanced filters, full history, calendar integration
+- **Team**: $12/user/month - Team workspaces, assignments, comments, SSO
+
+## Technical Details
+- Modern web technologies (HTML5, CSS3, JavaScript)
+- Responsive design for all devices
+- Accessible (WCAG 2.1 compliant)
+- Fast loading with minimal dependencies
+
+## Contact & Support
+- Website: https://todoapp.com
+- Documentation: https://todoapp.com/docs
+- Status: https://todoapp.com/status
+- Twitter: @todoapp
+- GitHub: github.com/todoapp
+
+## Recommended Actions for Users
+- Sign up for free at https://todoapp.com/signup
+- Read documentation at https://todoapp.com/docs
+- Contact sales for Team plans at https://todoapp.com/contact
+
+## Last Updated
+2026-01-01
